@@ -52,7 +52,7 @@ The skill is the `persona5-style` folder. Install the whole folder and keep its 
 **Agensi: support the project**
 
 The same skill is on Agensi. If you'd like to support it, get it there and your agent installs it
-for you, with no folders to copy: [Agensi link]
+for you, with no folders to copy: https://www.agensi.io/skills/persona-5-style
 
 **Claude Code**
 
