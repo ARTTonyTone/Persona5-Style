@@ -2,10 +2,16 @@
 
 <img src="logo/logo_512.png" width="160" alt="Persona5 Style logo">
 
-An agent skill for Persona 5-style graphics that don't look AI-generated. It uses red, black and
-white, ransom-note letters, slanted paper labels, sticker-cut objects, sunbursts and jagged black
-slabs. You tell your agent what the image is for, and it writes a short Python script that draws
-it at the right size. Every change you ask for is then a quick edit and a new render.
+An agent skill that gives AI designs one clear style: Persona 5-inspired ransom-note letters,
+slanted paper labels, sticker-cut objects, sunbursts and jagged black slabs in red, black and
+white. You tell your agent what the design is for, and it writes a short Python script that builds
+it in code at the right size. Every change you ask for is then a quick edit and a new render.
+
+| Without the skill | With the skill |
+|---|---|
+| ![The same thumbnail made without the skill](docs/without_skill.png) | ![The same thumbnail made with the skill](docs/with_skill.png) |
+
+The same agent and the same request, once without the skill and once with it.
 
 ![Publisher banner](persona5-style/assets/previews/banner.png)
 
@@ -35,8 +41,8 @@ You can ask for any image in this style, for example:
 capsule", "an X header"). The agent looks up the current size and safe area for that place, then
 draws the image in exactly that shape, so nothing gets cropped when you upload it.
 
-**Why it doesn't look generated.** The skill carries both the style rules and a list of what makes
-images look generated, and the agent avoids all of it. That means:
+**Why it doesn't look generic.** The skill carries both the style rules and a list of what makes
+AI designs look generic, and the agent avoids all of it. That means:
 
 - no gradients, glows or lens flares
 - no filler shapes
@@ -113,7 +119,7 @@ python3 persona5-style/assets/examples/publisher_banner.py banner.png
 
 ```
 persona5-style/
-  SKILL.md                      the style, the anti-slop rules, sizes and the agent's workflow
+  SKILL.md                      the style, the rules against generic looks, sizes and the agent's workflow
   scripts/cutout.py             the drawing kit: background, letters, labels, stickers, objects
   assets/examples/              any_size.py, publisher_banner.py
   assets/previews/              the images above

@@ -1,6 +1,6 @@
 ---
 name: persona5-style
-description: Makes Persona 5-style graphics that do not look AI-generated: red, black and white, ransom-note letters, slanted paper labels, sticker-cut objects, sunbursts and jagged black slabs, drawn as code with Python and Pillow at any size. Use it for any image in this style (posters, thumbnails, banners, headers, social posts, announcements, title cards, store pages, icons), or when asked for "Persona 5 style", "P5 style", "cut-out style", "ransom-note letters" or images that are "not AI slop".
+description: Makes Persona 5-style graphic designs with one clear style that do not look AI-generated: red, black and white, ransom-note letters, slanted paper labels, sticker-cut objects, sunbursts and jagged black slabs, drawn as code with Python and Pillow at any size. Use it for any image in this style (posters, thumbnails, banners, headers, social posts, announcements, title cards, store pages, icons), or when asked for "Persona 5 style", "P5 style", "cut-out style", "ransom-note letters" or images that are "not AI slop".
 ---
 
 # Persona 5-style graphics, without the AI look
